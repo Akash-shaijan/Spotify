@@ -1,0 +1,53 @@
+body{
+  background-color: #000;
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.icon-shadow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;                  
+    height: 45px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6); 
+    transition: all 0.3s ease;
+  }
+
+.effect {
+  color: #B3B3B3;
+  transition: all 0.1s ease;
+  font-weight: 500; 
+}
+
+
+  .home:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+ .effect:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  color: white;
+  
+}
+
+.search-bar input::placeholder {
+  color: #B3B3B3; 
+}
+
+.search-bar input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #fff; 
+}
+
+.search-bar i {
+  pointer-events: none; 
+  font-size: 18px;
+}
+

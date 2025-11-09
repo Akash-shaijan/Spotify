@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title >Spotify</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <!-- Logo and Home -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span class="text-white ms-4" style="font-size:2rem;">
+        <i class="bi bi-spotify"></i>
+      </span>
+      <span class="home text-white ms-4 rounded-circle bg-dark p-3 icon-shadow" style="font-size:1.7rem;">
+        <i class="bi bi-house-door-fill"></i>
+      </span>
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+      aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <!-- Search bar -->
+      <form class="d-flex mx-auto my-2 my-lg-0" style="max-width:500px; width:100%;">
+        <div class="search-bar position-relative w-100 ms-4">
+          <i class="bi bi-search text-secondary position-absolute top-50 start-0 translate-middle-y ms-3"></i>
+          <input type="search" class="bg-dark text-white ps-5 form-control" placeholder="What do you want to play?" style="border:0; border-radius:30px; height:45px;">
+        </div>
+      </form>
+
+      <!-- Right side -->
+      <div class="d-flex flex-wrap align-items-center ms-lg-3 gap-2">
+        <button class="effect btn" type="button">Premium</button>
+        <button class="effect btn" type="button">Support</button>
+        <button class="effect btn" type="button">Download</button>
+        <span class="text-white me-4 mb-2 ms-4 d-none d-lg-block" style="font-size:28px;">|</span>
+        <button class="effect btn text-secondary">
+          <div class="effect">
+            <span><i class="bi bi-arrow-down-circle"></i></span>
+            <span class="label">Install App</span>
+          </div>
+        </button>
+        <button class="effect btn" type="button">Sign Up</button>
+        <button style="font-size:1rem; height:50px; width:100px; background-color:white; border-radius:5px;" class="effect badge rounded-pill text-dark btn btn-outline-light me-2 ms-5" type="button">Login</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+
+    <div class="container bg-dark " style="border-radius: 10px;">
+      <div class="container"><h3 class="text-white pt-4">Trending Songs</h3></div>
+
+      <div class="container d-flex ">
+        <div class="row g-3">
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d0000b27305be603d0ab07ff5b195554e"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Haseen</h6>
+                <p class="card-text text-secondary">
+                  Taliwar, NDS,<br />
+                  Rippy Grewal
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d00001e02a910f34b82574fd28051d40d"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">
+                  I'm done.-I-popstar: <br />
+                  Vol:1
+                </h6>
+                <p class="card-text text-secondary">Maan Panu</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d00001e02a267c9ee202750ab5c5df4c2"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Usey Kehna(From "Tere ishk Mein")</h6>
+                <p class="card-text text-secondary">
+                  A R Rahman, Nitesh Aher,Jonita Gandhi, Irshadh
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d00001e0296f44a091a220c7fe1fd9686"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">
+                  I'm done.-I-popstar: <br />
+                  Vol:1
+                </h6>
+                <p class="card-text text-secondary">Maan Panu</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d00001e027fb5e93d046ec19cc194e699"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">
+                  I'm done.-I-popstar: <br />
+                  Vol:1
+                </h6>
+                <p class="card-text text-secondary">Maan Panu</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-4 bg-dark me-3">
+              <img
+                style="border-radius: 15px"
+                src="https://i.scdn.co/image/ab67616d00001e023a05bdad625cf7eea54bdef7"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">
+                  I'm done.-I-popstar: <br />
+                  Vol:1
+                </h6>
+                <p class="card-text text-secondary">Maan Panu</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="container">
+            <h3 class="text-white">Popular artists</h3>
+          </div>
+
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72ccbc028f92e65b2b722a78cc0"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">A.R.Rahman</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://i.scdn.co/image/ab676161000051745ba2d75eb08a2d672f9b69b7"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Arjit Singh</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://i.scdn.co/image/ab6761610000f1780f0be2054fe9594026a6b843"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Anirudh Ravichandran</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://i.scdn.co/image/ab6761610000f178cb6926f44f620555ba444fca"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Pritam</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://i.scdn.co/image/ab6761610000f1783db0499a689aa9b4a47ebba3"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Shankar-Ehsaan-Loy</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-3 col-sm-4 mb-3">
+            <div class="card mt-2 bg-dark me-3">
+              <img
+                class="card-img-top rounded-circle mx-auto mt-3"
+                style="width: 100%; aspect-ratio: 1/1; object-fit: cover"
+                src="https://i.scdn.co/image/ab6761610000f1788de0e6e7e55d7773931ab7f4"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h6 class="text-white">Udit Narayan</h6>
+                <p class="card-text text-secondary">Artist</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
